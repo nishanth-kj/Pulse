@@ -37,13 +37,13 @@ export default function Home() {
 
   useEffect(() => {
     // Fetch Repo Stats
-    fetch('https://api.github.com/repos/nishanth-kj/Pin-Board')
+    fetch('https://api.github.com/repos/nishanth-kj/Pulse')
       .then((res) => res.json())
       .then((data) => setStats(data))
       .catch((err) => console.error(err));
 
     // Fetch Releases for Download Count and Version
-    fetch('https://api.github.com/repos/nishanth-kj/Pin-Board/releases')
+    fetch('https://api.github.com/repos/nishanth-kj/Pulse/releases')
       .then((res) => res.json())
       .then((data: ReleaseData[]) => {
         if (Array.isArray(data) && data.length > 0) {
@@ -64,7 +64,7 @@ export default function Home() {
       {/* Grid Background */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] pointer-events-none" />
 
-      <main className="container mx-auto px-4 py-20 flex flex-col items-center text-center relative z-10 w-full">
+      <main className="container mx-auto px-4 pt-6 pb-20 flex flex-col items-center text-center relative z-10 w-full">
 
         <Navbar />
 
@@ -74,11 +74,11 @@ export default function Home() {
             <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span> {version} is Live
           </div>
           <h1 className="text-5xl md:text-7xl font-bold text-slate-900 dark:text-white mb-8 tracking-tight leading-tight">
-            Focus on work.<br />
-            <span className="text-slate-500 dark:text-gray-500">Pin your thoughts.</span>
+            Power up.<br />
+            <span className="text-slate-500 dark:text-gray-500">Your ultimate desktop toolkit.</span>
           </h1>
           <p className="text-xl text-slate-600 dark:text-gray-400 max-w-2xl mx-auto leading-relaxed mb-10">
-            The minimalist, always-on-top sticky note application.
+            The minimalist, lightning-fast utilities application.
             Built with Rust for zero latency.
           </p>
 
@@ -98,7 +98,7 @@ export default function Home() {
               Documentation
             </Link>
             <a
-              href="https://github.com/nishanth-kj/Pin-Board"
+              href="https://github.com/nishanth-kj/Pulse"
               className="px-8 py-4 border border-slate-300 dark:border-gray-800 hover:border-slate-400 dark:hover:border-gray-600 bg-white dark:bg-gray-900 hover:bg-slate-50 dark:hover:bg-gray-800 text-slate-700 dark:text-gray-300 rounded-full font-bold text-lg transition-all flex items-center gap-2"
             >
               <Github size={20} /> Source
@@ -110,35 +110,36 @@ export default function Home() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-5xl mb-32 relative">
           <div className="absolute inset-0 bg-blue-500/5 blur-[100px] rounded-full pointer-events-none" />
 
-          {/* Card 1: Note */}
-          <div className="bg-yellow-50 dark:bg-yellow-100 text-slate-800 p-6 rounded-lg shadow-xl transform -rotate-2 hover:rotate-0 transition-transform duration-300 border-t-8 border-yellow-400 dark:border-yellow-300 min-h-[220px] flex flex-col relative z-10">
+          {/* Card 1: Clipboard */}
+          <div className="bg-blue-50 dark:bg-blue-100 text-slate-800 p-6 rounded-lg shadow-xl transform -rotate-2 hover:rotate-0 transition-transform duration-300 border-t-8 border-blue-400 dark:border-blue-300 min-h-[220px] flex flex-col relative z-10">
             <div className="font-sans font-bold text-xl mb-4 flex justify-between">
-              <span>Idea 💡</span>
-              <span className="text-slate-400 text-sm">📌</span>
+              <span>Clipboard �</span>
+              <span className="text-slate-400 text-sm opacity-50 font-mono">⌘+Shift+V</span>
             </div>
-            <p className="font-medium text-lg leading-snug font-sans">
-              Fix the button bug in the UI header... Done! ✅
-            </p>
-            <div className="mt-auto pt-4 flex gap-2">
-              <div className="w-4 h-4 rounded-full bg-cyan-400"></div>
-              <div className="w-4 h-4 rounded-full bg-pink-400"></div>
+            <div className="flex flex-col gap-3 font-mono text-sm mt-1">
+              <div className="bg-white/50 p-2 rounded border border-blue-200 truncate font-semibold" title="https://github.com/Pulse">https://github.com/Pulse</div>
+              <div className="bg-white/50 p-2 rounded border border-blue-200 truncate text-slate-600">cargo run --release</div>
+              <div className="bg-white/50 p-2 rounded border border-blue-200 flex items-center gap-2 text-slate-500"><div className="w-3 h-3 rounded-full bg-pink-500"></div> #EC4899</div>
             </div>
           </div>
 
           {/* Card 2: Timer */}
           <LiveTimerCard />
 
-          {/* Card 3: Note */}
-          <div className="bg-pink-50 dark:bg-pink-100 text-slate-800 p-6 rounded-lg shadow-xl transform rotate-3 hover:rotate-0 transition-transform duration-300 border-t-8 border-pink-400 dark:border-pink-300 min-h-[220px] flex flex-col z-10">
+          {/* Card 3: Quick Launch */}
+          <div className="bg-indigo-50 dark:bg-indigo-100 text-slate-800 p-6 rounded-lg shadow-xl transform rotate-3 hover:rotate-0 transition-transform duration-300 border-t-8 border-indigo-400 dark:border-indigo-300 min-h-[220px] flex flex-col z-10">
             <div className="font-sans font-bold text-xl mb-4 flex justify-between">
-              <span>Meeting</span>
-              <span className="text-slate-400 text-sm">📌</span>
+              <span>Launcher 🚀</span>
+              <span className="text-slate-400 text-sm opacity-50 font-mono">Alt+Space</span>
             </div>
-            <p className="font-medium text-lg leading-snug font-sans">
-              Deploy website to GitHub Pages at 3 PM.
-            </p>
-            <div className="mt-auto pt-4 flex gap-2">
-              <div className="w-4 h-4 rounded-full bg-yellow-400"></div>
+            <div className="bg-white p-3 rounded-xl shadow-inner flex items-center gap-3 mb-4 mt-2">
+              <span className="text-indigo-500 font-bold">›</span>
+              <span className="text-slate-600 font-medium">calc</span>
+              <span className="ml-auto text-slate-400 text-xs text-right leading-none">Enter</span>
+            </div>
+            <div className="mt-auto flex justify-between items-center">
+              <div className="text-xs font-bold text-slate-400 uppercase tracking-widest">Shortcut</div>
+              <div className="px-2 py-1 bg-white rounded text-xs font-bold shadow-sm">Enter ↵</div>
             </div>
           </div>
         </div>
@@ -153,7 +154,7 @@ export default function Home() {
 
         {/* Features Grid */}
         <div id="features" className="w-full max-w-6xl text-left">
-          <h2 className="text-3xl font-bold mb-16 text-slate-900 dark:text-white text-center">Why <span className="text-blue-500">Pin-Board</span>?</h2>
+          <h2 className="text-3xl font-bold mb-16 text-slate-900 dark:text-white text-center">Why <span className="text-blue-500">Pulse</span>?</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <FeatureCard
               icon={<Zap className="text-yellow-500 dark:text-yellow-400" size={32} />}

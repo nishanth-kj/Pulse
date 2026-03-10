@@ -36,7 +36,7 @@ jobs:
 
       - name: Build
         env:
-          NEXT_PUBLIC_BASE_PATH: /Pin-Board
+          NEXT_PUBLIC_BASE_PATH: /Pulse
         run: npm run build
 
       - name: Upload artifact

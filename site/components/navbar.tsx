@@ -21,15 +21,15 @@ export function Navbar() {
     return (
         <nav className="w-full max-w-6xl mx-auto flex justify-between items-center mb-16 md:mb-24 px-4 relative z-50">
             <Link href="/" className="text-xl font-black tracking-tighter text-slate-900 dark:text-white flex items-center gap-2 group">
-                <span className="text-blue-500">📌</span> Pin-Board
+                <span className="text-blue-500">⚡</span> Pulse
             </Link>
 
             {/* Desktop Menu */}
             <div className="hidden md:flex gap-10 text-sm font-bold text-slate-600 dark:text-gray-400 items-center">
                 <Link href="/docs" className="hover:text-blue-600 dark:hover:text-white transition-colors">Docs</Link>
                 <Link href="/#features" className="hover:text-blue-600 dark:hover:text-white transition-colors">Features</Link>
-                <Link href="/download" className="hover:text-blue-600 dark:hover:text-white transition-colors">Download</Link>
-                <a href="https://github.com/nishanth-kj/Pin-Board" target="_blank" rel="noopener noreferrer" className="hover:text-black dark:hover:text-white transition-colors flex items-center gap-2">
+                <Link href="/download" className="hover:text-blue-600 dark:hover:text-white transition-colors relative -top-0.5">Download</Link>
+                <a href="https://github.com/nishanth-kj/Pulse" target="_blank" rel="noopener noreferrer" className="hover:text-black dark:hover:text-white transition-colors flex items-center gap-2">
                     <Github size={16} /> GitHub
                 </a>
                 <ThemeToggle />
@@ -55,7 +55,7 @@ export function Navbar() {
                     {/* Perfect Header Alignment */}
                     <div className="flex justify-between items-center px-4 h-[88px] w-full max-w-6xl mx-auto">
                         <div className="text-xl font-black tracking-tighter">
-                            📌 Pin-Board
+                            ⚡ Pulse
                         </div>
                         <button
                             onClick={() => setIsMenuOpen(false)}
@@ -86,7 +86,7 @@ export function Navbar() {
                             onClick={() => setIsMenuOpen(false)}
                         />
                         <a
-                            href="https://github.com/nishanth-kj/Pin-Board"
+                            href="https://github.com/nishanth-kj/Pulse"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="flex items-center gap-4 p-5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-[2rem] active:scale-[0.98] transition-all"

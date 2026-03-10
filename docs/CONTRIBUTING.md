@@ -1,6 +1,6 @@
-# Contributing to Pin-Board
+# Contributing to Pulse
 
-We love your input! We want to make contributing to Pin-Board as easy and transparent as possible.
+We love your input! We want to make contributing to Pulse as easy and transparent as possible.
 
 ## How to Contribute
 1.  **Fork the repo** and create your branch from `master`.

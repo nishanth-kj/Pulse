@@ -8,7 +8,7 @@ export function Footer() {
             <div className="container mx-auto px-4 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
                 <div className="max-w-sm">
                     <div className="text-xl font-black tracking-tighter mb-2 text-slate-900 dark:text-white">
-                        📌 Pin-Board
+                        ⚡ Pulse
                     </div>
                     <p className="text-slate-500 text-xs leading-relaxed">
                         The native, minimalist workspace for focus and productivity.
@@ -28,9 +28,9 @@ export function Footer() {
                     <div className="flex flex-col gap-2">
                         <span className="font-bold uppercase tracking-widest text-[9px] text-slate-400">Support</span>
                         <div className="flex gap-4">
-                            <a href="https://github.com/nishanth-kj/Pin-Board/issues" className="text-xs text-slate-600 dark:text-slate-400 hover:text-blue-500 transition-colors">Issues</a>
-                            <a href="https://github.com/nishanth-kj/Pin-Board/discussions" className="text-xs text-slate-600 dark:text-slate-400 hover:text-blue-500 transition-colors">Discussions</a>
-                            <a href="mailto:support@pinboard.pro" className="text-xs text-slate-600 dark:text-slate-400 hover:text-blue-500 transition-colors">Contact</a>
+                            <a href="https://github.com/nishanth-kj/Pulse/issues" className="text-xs text-slate-600 dark:text-slate-400 hover:text-blue-500 transition-colors">Issues</a>
+                            <a href="https://github.com/nishanth-kj/Pulse/discussions" className="text-xs text-slate-600 dark:text-slate-400 hover:text-blue-500 transition-colors">Discussions</a>
+                            <a href="mailto:support@pulse.pro" className="text-xs text-slate-600 dark:text-slate-400 hover:text-blue-500 transition-colors">Contact</a>
                         </div>
                     </div>
                 </div>

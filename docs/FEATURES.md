@@ -1,6 +1,6 @@
 # Features 🚀
 
-Pin-Board is packed with productivity-focused features.
+Pulse is packed with productivity-focused features.
 
 ### 📌 Always On Top
 Keep your most important information visible at all times. Whether it's a code snippet, a meeting ID, or your to-do list, it stays on top of your browser or IDE.
@@ -14,4 +14,4 @@ Built-in focus timer to help you use the Pomodoro technique or track deadlines. 
 -   **Glassmorphism**: A modern, sleek look that matches [Windows 11](https://www.microsoft.com/windows) and [macOS](https://www.apple.com/macos).
 
 ### 🔒 Privacy First
-Pin-Board stores everything locally on your machine. No cloud sync, no tracking, no data collection. Just you and your work.
+Pulse stores everything locally on your machine. No cloud sync, no tracking, no data collection. Just you and your work.
