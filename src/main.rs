@@ -23,7 +23,7 @@ fn main() -> eframe::Result<()> {
     };
 
     eframe::run_native(
-        "Pin-Board",
+        "Pulse",
         native_options,
         Box::new(|cc| {
             Ok(Box::new(AppState::new(cc)))

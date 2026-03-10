@@ -29,25 +29,25 @@ jobs:
       - name: Create AppImage
         run: |
           mkdir -p AppDir/usr/bin AppDir/usr/share/applications AppDir/usr/share/icons/hicolor/256x256/apps
-          cp target/release/Pin-Board AppDir/usr/bin/
-          cat > AppDir/usr/share/applications/pin-board.desktop << EOF
+          cp target/release/Pulse AppDir/usr/bin/
+          cat > AppDir/usr/share/applications/pulse.desktop << EOF
           [Desktop Entry]
-          Name=Pin-Board
-          Exec=Pin-Board
-          Icon=pin-board
+          Name=Pulse
+          Exec=Pulse
+          Icon=pulse
           Type=Application
           Categories=Utility;
           EOF
           # Create simple icon
-          cp assets/icon.png AppDir/usr/share/icons/hicolor/256x256/apps/pin-board.png || echo "No icon found, skipping"
+          cp assets/icon.png AppDir/usr/share/icons/hicolor/256x256/apps/pulse.png || echo "No icon found, skipping"
           # Package as tar.gz
-          cd AppDir && tar -czf ../Pin-Board-linux-x64.tar.gz * && cd ..
+          cd AppDir && tar -czf ../Pulse-linux-x64.tar.gz * && cd ..
 
       - name: Upload Linux Artifact
         uses: actions/upload-artifact@v4
         with:
           name: linux-build
-          path: Pin-Board-linux-x64.tar.gz
+          path: Pulse-linux-x64.tar.gz
 
   build-windows:
     name: Build Windows
@@ -65,15 +65,15 @@ jobs:
         shell: pwsh
         run: |
           mkdir staging
-          cp target/release/Pin-Board.exe staging/
+          cp target/release/Pulse.exe staging/
           cp README.md staging/
-          Compress-Archive -Path staging/* -DestinationPath Pin-Board-windows-x64.zip
+          Compress-Archive -Path staging/* -DestinationPath Pulse-windows-x64.zip
 
       - name: Upload Windows Artifact
         uses: actions/upload-artifact@v4
         with:
           name: windows-build
-          path: Pin-Board-windows-x64.zip
+          path: Pulse-windows-x64.zip
 
   build-macos-intel:
     name: Build macOS Intel
@@ -92,15 +92,15 @@ jobs:
       - name: Create DMG
         run: |
           mkdir -p dmg_contents
-          cp target/x86_64-apple-darwin/release/Pin-Board dmg_contents/
+          cp target/x86_64-apple-darwin/release/Pulse dmg_contents/
           cp README.md dmg_contents/
-          hdiutil create -volname "Pin-Board" -srcfolder dmg_contents -ov -format UDZO Pin-Board-macos-intel.dmg
+          hdiutil create -volname "Pulse" -srcfolder dmg_contents -ov -format UDZO Pulse-macos-intel.dmg
 
       - name: Upload macOS Intel Artifact
         uses: actions/upload-artifact@v4
         with:
           name: macos-intel-build
-          path: Pin-Board-macos-intel.dmg
+          path: Pulse-macos-intel.dmg
 
   build-macos-arm:
     name: Build macOS ARM
@@ -119,15 +119,15 @@ jobs:
       - name: Create DMG
         run: |
           mkdir -p dmg_contents
-          cp target/aarch64-apple-darwin/release/Pin-Board dmg_contents/
+          cp target/aarch64-apple-darwin/release/Pulse dmg_contents/
           cp README.md dmg_contents/
-          hdiutil create -volname "Pin-Board" -srcfolder dmg_contents -ov -format UDZO Pin-Board-macos-arm64.dmg
+          hdiutil create -volname "Pulse" -srcfolder dmg_contents -ov -format UDZO Pulse-macos-arm64.dmg
 
       - name: Upload macOS ARM Artifact
         uses: actions/upload-artifact@v4
         with:
           name: macos-arm-build
-          path: Pin-Board-macos-arm64.dmg
+          path: Pulse-macos-arm64.dmg
 
   release:
     name: Create Release
@@ -151,7 +151,7 @@ jobs:
         with:
           generate_release_notes: true
           files: |
-            artifacts/linux-build/Pin-Board-linux-x64.tar.gz
-            artifacts/windows-build/Pin-Board-windows-x64.zip
-            artifacts/macos-intel-build/Pin-Board-macos-intel.dmg
-            artifacts/macos-arm-build/Pin-Board-macos-arm64.dmg
+            artifacts/linux-build/Pulse-linux-x64.tar.gz
+            artifacts/windows-build/Pulse-windows-x64.zip
+            artifacts/macos-intel-build/Pulse-macos-intel.dmg
+            artifacts/macos-arm-build/Pulse-macos-arm64.dmg

@@ -11,7 +11,7 @@ export function FloatingGitHub() {
             {isOpen && (
                 <div className="flex flex-col gap-2 mb-2 animate-in slide-in-from-bottom-4 fade-in duration-200">
                     <a
-                        href="https://github.com/nishanth-kj/Pin-Board/issues/new?labels=bug"
+                        href="https://github.com/nishanth-kj/Pulse/issues/new?labels=bug"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center gap-3 px-4 py-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-xl hover:border-red-500 transition-all text-xs md:text-sm font-bold"
@@ -22,7 +22,7 @@ export function FloatingGitHub() {
                         Report a Bug
                     </a>
                     <a
-                        href="https://github.com/nishanth-kj/Pin-Board/issues/new?labels=enhancement"
+                        href="https://github.com/nishanth-kj/Pulse/issues/new?labels=enhancement"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center gap-3 px-4 py-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-xl hover:border-blue-500 transition-all text-xs md:text-sm font-bold"

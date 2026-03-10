@@ -14,8 +14,8 @@ interface DocFile {
     icon: React.ReactNode;
 }
 
-const GITHUB_RAW_BASE = "https://raw.githubusercontent.com/nishanth-kj/Pin-Board/master/";
-const GITHUB_API_BASE = "https://api.github.com/repos/nishanth-kj/Pin-Board/contents/";
+const GITHUB_RAW_BASE = "https://raw.githubusercontent.com/nishanth-kj/Pulse/master/";
+const GITHUB_API_BASE = "https://api.github.com/repos/nishanth-kj/Pulse/contents/";
 
 export default function DocsPage() {
     const [docsList, setDocsList] = useState<DocFile[]>([
@@ -141,7 +141,7 @@ export default function DocsPage() {
                             <div className="pt-8 border-t border-slate-200 dark:border-slate-800">
                                 <h3 className="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 mb-4 px-4">Community</h3>
                                 <a
-                                    href="https://github.com/nishanth-kj/Pin-Board/issues/new?labels=bug"
+                                    href="https://github.com/nishanth-kj/Pulse/issues/new?labels=bug"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-bold text-slate-600 dark:text-slate-400 hover:text-red-500 transition-colors"
@@ -150,7 +150,7 @@ export default function DocsPage() {
                                     <span>Report a Bug</span>
                                 </a>
                                 <a
-                                    href="https://github.com/nishanth-kj/Pin-Board/issues/new?labels=enhancement"
+                                    href="https://github.com/nishanth-kj/Pulse/issues/new?labels=enhancement"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-bold text-slate-600 dark:text-slate-400 hover:text-blue-500 transition-colors"

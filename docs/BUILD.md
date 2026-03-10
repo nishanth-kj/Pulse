@@ -1,4 +1,4 @@
-# 🏗 Building Pin-Board
+# 🏗 Building Pulse
 
 ## Prerequisites
 - **Rust Toolchain**: Install via [rustup](https://rustup.rs).
@@ -8,7 +8,7 @@ To build a release binary for your current OS:
 ```bash
 cargo build --release
 ```
-The binary will be in `target/release/Pin-Board` (or `.exe`).
+The binary will be in `target/release/Pulse` (or `.exe`).
 
 ## Cross-Platform Build (Using GitHub Actions)
 The easiest way to build for all platforms is to **Fork this repository** and push a tag:

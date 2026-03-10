@@ -51,7 +51,7 @@ impl AppState {
 
         // Initialize Tray Icon (Safe on Linux after GTK init)
         let tray_menu = Menu::new();
-        let quit = MenuItem::with_id("quit", "Exit Pin-Board", true, None);
+        let quit = MenuItem::with_id("quit", "Exit Pulse", true, None);
         let _ = tray_menu.append_items(&[&quit]);
         
         let icon_rgba = vec![120u8, 180, 255, 255].into_iter().cycle().take(64 * 64 * 4).collect();
@@ -59,7 +59,7 @@ impl AppState {
         
         let tray = TrayIconBuilder::new()
             .with_menu(Box::new(tray_menu))
-            .with_tooltip("Pin-Board")
+            .with_tooltip("Pulse")
             .with_icon(icon)
             .build()
             .ok();
@@ -76,7 +76,7 @@ impl AppState {
         });
 
         if let Some(storage) = cc.storage {
-             if let Some(value) = storage.get_string("pinboard_state") {
+             if let Some(value) = storage.get_string("pulse_state") {
                  let mut app: AppState = serde_json::from_str(&value).unwrap_or_default();
                  app._tray = tray;
                  for pin in &mut app.pins {
@@ -387,7 +387,7 @@ impl AppState {
 impl eframe::App for AppState {
     fn save(&mut self, storage: &mut dyn eframe::Storage) {
          if let Ok(value) = serde_json::to_string(self) {
-             storage.set_string("pinboard_state", value);
+             storage.set_string("pulse_state", value);
          }
     }
 

@@ -1,12 +1,12 @@
-# Getting Started with Pin-Board 📌
+# Getting Started with Pulse 📌
 
-Welcome to Pin-Board, the minimalist, always-on-top workspace built for focus and speed.
+Welcome to Pulse, the minimalist, always-on-top workspace built for focus and speed.
 
 ## Installation
 
-1.  **Download**: Head over to our [Download Page](https://pinboard.pro/download) and grab the binary for your OS (Windows, macOS, or Linux).
-2.  **Run**: Pin-Board is a portable native app. Just run the executable, and you're ready to go. No installation wizards required.
-3.  **Pin it**: By default, Pin-Board stays on top of all other windows.
+1.  **Download**: Head over to our [Download Page](https://nishanth-kj.github.io/Pulse/download) and grab the binary for your OS (Windows, macOS, or Linux).
+2.  **Run**: Pulse is a portable native app. Just run the executable, and you're ready to go. No installation wizards required.
+3.  **Pin it**: By default, Pulse stays on top of all other windows.
 
 ## Core Features
 

@@ -1,10 +1,10 @@
-# ✨ Pin-Board Pro
+# ✨ Pulse
 
-**Pin-Board Pro** is a modern, lightweight desktop application that lets you stick **floating notes (pins)** anywhere on your screen. Keep your to-dos, reminders, and thoughts always visible above other windows.
+**Pulse** is a modern, lightweight desktop utils application. Keep your to-dos, reminders, and thoughts always visible above other windows.
 
 Built with **Rust** and **egui** for blazing speed and minimal resource usage.
 
-🌐 **Website**: [nishanth-kj.github.io/Pin-Board](https://nishanth-kj.github.io/Pin-Board)
+🌐 **Website**: [nishanth-kj.github.io/Pulse](https://nishanth-kj.github.io/Pulse)
 
 ## 🚀 Features
 
@@ -19,7 +19,7 @@ Built with **Rust** and **egui** for blazing speed and minimal resource usage.
 ## 📦 Installation
 
 ### Download Binaries
-Go to the [Releases](https://github.com/nishanth-kj/Pin-Board/releases) page to download the latest version for your OS.
+Go to the [Releases](https://github.com/nishanth-kj/Pulse/releases) page to download the latest version for your OS.
 
 ### Build from Source
 If you prefer to build it yourself:
@@ -27,8 +27,8 @@ If you prefer to build it yourself:
 1.  **Install Rust**: [rustup.rs](https://rustup.rs/)
 2.  **Clone the repo**:
     ```bash
-    git clone https://github.com/nishanth-kj/Pin-Board.git
-    cd Pin-Board
+    git clone https://github.com/nishanth-kj/Pulse.git
+    cd Pulse
     ```
 3.  **Run**:
     ```bash

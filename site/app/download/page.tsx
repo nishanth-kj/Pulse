@@ -30,7 +30,7 @@ export default function DownloadPage() {
     useEffect(() => {
         async function fetchLatest() {
             try {
-                const res = await fetch('https://api.github.com/repos/nishanth-kj/Pin-Board/releases/latest');
+                const res = await fetch('https://api.github.com/repos/nishanth-kj/Pulse/releases/latest');
                 if (!res.ok) throw new Error('Failed to fetch');
                 const data = await res.json();
                 setRelease(data);
@@ -63,7 +63,7 @@ export default function DownloadPage() {
 
                 <div className="text-center max-w-3xl mb-16 pt-10">
                     <h1 className="text-5xl md:text-7xl font-black mb-8 tracking-tight text-slate-900 dark:text-white leading-tight">
-                        Get Pin-Board
+                        Get Pulse
                     </h1>
                     <p className="text-xl text-slate-600 dark:text-gray-400 max-w-2xl mx-auto leading-relaxed">
                         Experience the ultimate floating sticky notes. Native, fast, and always where you need it.

@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Pin-Board",
-  description: "Floating sticky notes for your desktop. Always on top, modern UI.",
+  title: "Pulse",
+  description: "Modern, lightning-fast desktop utilities application. Built with Rust.",
 };
 
 import { ThemeProvider } from "../components/theme-provider";
