@@ -15,7 +15,7 @@ Built with **Rust** and **egui** for blazing speed and minimal resource usage.
 - **Resizable**: Drag the bottom-right corner (⇲) to resize any pin.
 - **Persistence**: Your pins and their positions are saved automatically.
 - **Cross-Platform**: Runs on Windows, macOS, and Linux.
-
+- **Slint
 ## 📦 Installation
 
 ### Download Binaries
